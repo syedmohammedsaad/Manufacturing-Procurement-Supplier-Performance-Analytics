@@ -1,3 +1,11 @@
+> **Recruiter quick view**  
+> Procurement spend, supplier performance, delivery timeliness, payment status and material quality analysis.  
+> **Core stack:** Excel · MySQL · SQL · Power BI · DAX  
+> **Project type:** Portfolio / learning project. See the sections below for dataset provenance, implementation details, setup and limitations.  
+> **Author:** Syed Mohammed Saad · [Portfolio](https://syedmohammedsaad.github.io) · [GitHub](https://github.com/syedmohammedsaad)
+
+---
+
 # Manufacturing Procurement & Supplier Performance Analytics
 
 ## 1. Project Overview
