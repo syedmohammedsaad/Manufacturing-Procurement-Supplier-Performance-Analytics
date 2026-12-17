@@ -418,6 +418,16 @@ Manufacturing Procurement & Supplier Performance Analytics/
 └── REQUIREMENTS.md
 ```
 
+## Getting Started
+
+1. Clone the repository and review `REQUIREMENTS.md` and the project documentation.
+2. Open `Excel/Manufacturing_Procurement_Dataset.xlsx` to inspect the source workbook and data dictionary.
+3. Use `MySQL/procurement_database.sql` to create and populate the analytical database in MySQL.
+4. Open `PowerBI/Manufacturing_Procurement_Dashboard.pbix` in Power BI Desktop and configure the database connection for your environment.
+5. Review the data-quality reports and dashboard images in `Data_Quality/` and `Images/`.
+
+The dataset is a portfolio project dataset. The metrics in this README describe the included analysis and should be revalidated if the workbook or SQL transformations are changed.
+
 ## 14. Project Conclusion
 
 This project provided me with practical experience in completing an end-to-end data analytics workflow using Microsoft Excel, MySQL and Power BI.
